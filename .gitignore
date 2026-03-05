@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Ignore local virtual environment
+ml_env/
+
+# Ignore model artifacts if not needed in repo
+#artifacts/
+#artifacts/model_data.joblib
